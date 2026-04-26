@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Amor ❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background:
+        linear-gradient(rgba(255, 117, 140, 0.55), rgba(255, 126, 179, 0.55)),
+        url('https://cdn.discordapp.com/attachments/1447891351990440059/1498030016569802853/IMG_9620.jpg?ex=69efacac&is=69ee5b2c&hm=da42fb242ebd2986954e1cfa4b09c7d96efab70f52dce3d06e0263528a69d9f8&');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 40px 20px;
+      backdrop-filter: blur(4px);
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+
+    .slider {
+      width: 280px;
+      height: 350px;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 5px solid white;
+      box-shadow: 0 0 20px rgba(255,255,255,0.5);
+      position: relative;
+    }
+
+    .slides {
+      display: flex;
+      width: 400%;
+      animation: slide 16s infinite;
+    }
+
+    .slides img {
+      width: 280px;
+      height: 350px;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      20% { transform: translateX(0); }
+      25% { transform: translateX(-280px); }
+      45% { transform: translateX(-280px); }
+      50% { transform: translateX(-560px); }
+      70% { transform: translateX(-560px); }
+      75% { transform: translateX(-840px); }
+      95% { transform: translateX(-840px); }
+      100% { transform: translateX(0); }
+    }
+
+    .timer {
+      font-size: 1.5rem;
+      margin-top: 25px;
+      font-weight: bold;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 25px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: #ff4f81;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ffe4ec;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .love-text {
+      max-width: 800px;
+      font-size: 1.3rem;
+      line-height: 2;
+      background: rgba(0,0,0,0.35);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+      text-shadow: 0 0 8px rgba(0,0,0,0.5);
+    }
+
+    .hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255,255,255,0.8);
+      animation: float 6s linear infinite;
+      font-size: 24px;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(100vh);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-10vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Primeira Página -->
+  <div class="page" id="homePage">
+    <h1>Eu Te Amo ❤️</h1>
+    <p>Você é a melhor parte da minha vida.</p>
+
+    <div class="slider">
+      <div class="slides">
+        <img src="https://cdn.discordapp.com/attachments/1447891351990440059/1498030462889627658/IMG_6252.jpg?ex=69efad16&is=69ee5b96&hm=dded6e29e62842a036a5a1596f9019408e46357fe9c738b56391b98646c162e4&">
+        <img src="https://cdn.discordapp.com/attachments/1447891351990440059/1498030506510520533/IMG_2957.jpg?ex=69efad20&is=69ee5ba0&hm=70b5e90897f1c606cc6cb6c5c296f4936fa41e692f3e03fa8a2d5b4b521150fc&">
+        <img src="https://cdn.discordapp.com/attachments/1447891351990440059/1498030762182836274/FullSizeRender.jpg?ex=69efad5d&is=69ee5bdd&hm=e0886e25a0b0e8752978ea6400fcfbafa0410d0163f81f919e2988db112e49d9&">
+        <img src="https://cdn.discordapp.com/attachments/1447891351990440059/1498030865186558122/IMG_0064.jpg?ex=69efad76&is=69ee5bf6&hm=c7caa9fbdae91e7d37935f5632681af40cc831caabb13f008f798d6d3f12a212&">
+      </div>
+    </div>
+
+    <div class="timer">
+      Estamos juntos há 239 dias ❤️
+    </div>
+
+    <button onclick="mostrarMensagem()">
+      Clique aqui Vivi ❤️
+    </button>
+  </div>
+
+  <!-- Segunda Página -->
+  <div class="page hidden" id="lovePage">
+    <div class="love-text">
+      Você chegou na minha vida de um jeito inesperado, mas se tornou uma das partes mais bonitas dela. Seu sorriso ilumina meus dias, sua voz acalma meu coração, e cada momento com você se transforma em uma lembrança especial.<br><br>
+
+      Amar você é como viver em um sonho bonito, onde cada detalhe tem mais cor, mais sentido e mais felicidade. Você é meu porto seguro, minha paz em meio ao caos, e a razão de tantos sorrisos sinceros.<br><br>
+
+      Não importa o tempo, a distância ou as dificuldades… meu sentimento por você continua forte, verdadeiro e especial. Porque quando o amor é real, ele supera tudo.<br><br>
+
+      Você não é apenas alguém importante para mim… você é uma parte do meu coração que eu nunca quero perder. ❤️
+    </div>
+  </div>
+
+  <div class="hearts" id="hearts"></div>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("homePage").classList.add("hidden");
+      document.getElementById("lovePage").classList.remove("hidden");
+    }
+
+    function criarCoracao() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+      heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+
+      document.getElementById("hearts").appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(criarCoracao, 300);
+  </script>
+
+</body>
+</html>
